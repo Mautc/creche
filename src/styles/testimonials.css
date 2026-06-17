@@ -1,0 +1,133 @@
+#testimonials {
+  min-height: 80vh;
+  background: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  padding-block: 5rem;
+  gap: 3rem;
+  overflow: hidden;
+}
+
+#testimonials header {
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  gap: 1rem;
+  padding-inline: 2rem;
+  align-items: center;
+}
+
+#testimonials header .eyebrow {
+  color: var(--primary-color);
+  font-weight: var(--fw-bold);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#testimonials p {
+  color: var(--second-text-color);
+}
+
+#testimonials .carousel {
+  display: flex;
+  width: 90%;
+  align-self: center;
+}
+
+#testimonials .carousel:hover .carousel-content {
+  animation-play-state: paused;
+  cursor: pointer;
+}
+
+#testimonials .carousel-content {
+  display: flex;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+  animation: swipe 30000ms linear infinite;
+}
+
+#testimonials .carousel-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 14rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 1.625rem;
+  text-align: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+#testimonials .carousel-card > img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent-color);
+}
+
+#testimonials .rating {
+  display: flex;
+  margin-top: auto;
+  gap: 2px;
+}
+
+#testimonials .names {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+}
+
+#testimonials .names :first-child {
+  color: var(--text-color);
+  font-size: var(--fs-base);
+}
+
+#testimonials .names :last-child {
+  color: var(--primary-color);
+  font-weight: var(--fw-md);
+}
+
+#testimonials .testimony p {
+  font-size: var(--fs-sm);
+  font-style: italic;
+  color: var(--second-text-color);
+}
+
+@keyframes swipe {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@media (width >= 580px) {
+  #testimonials {
+    gap: 4rem;
+    align-items: center;
+  }
+
+  #testimonials header p {
+    width: 60%;
+  }
+
+  #testimonials .carousel {
+    overflow-x: hidden;
+    width: 70%;
+  }
+
+  #testimonials .testimony {
+    width: 80%;
+  }
+
+  #testimonials .carousel-card {
+    min-width: 22rem;
+    min-height: 20rem;
+  }
+}
